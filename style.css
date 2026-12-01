@@ -1,0 +1,269 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: 'Cairo', sans-serif;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    background: #0c1422;
+    border-left: 1px solid #1b2b40;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    color: #42d9f5;
+    font-size: 27px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.sidebar h2 span {
+    color: white;
+}
+
+.sidebar button {
+    background: #10263a;
+    border: 1px solid #23617b;
+    color: #42d9f5;
+    padding: 13px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.side-menu {
+    margin-top: 40px;
+}
+
+.side-menu p {
+    color: #687d96;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.side-menu div {
+    padding: 13px;
+    color: #9db0c7;
+    margin-bottom: 7px;
+    border-radius: 8px;
+}
+
+.side-menu .active {
+    background: #142b40;
+    color: #42d9f5;
+}
+
+.system-status {
+    margin-top: auto;
+    color: #8da2b9;
+    font-size: 13px;
+}
+
+.system-status span {
+    display: inline-block;
+    background: #36dc91;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+/* MAIN */
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+header {
+    height: 75px;
+    border-bottom: 1px solid #1b2b40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+}
+
+header h3 {
+    font-size: 17px;
+}
+
+.status {
+    color: #36dc91;
+    font-size: 12px;
+}
+
+/* CHAT */
+
+.chat {
+    flex: 1;
+    width: 100%;
+    max-width: 950px;
+    margin: auto;
+    padding: 35px;
+    overflow-y: auto;
+}
+
+.welcome {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.circle {
+    width: 115px;
+    height: 115px;
+    border: 2px solid #2389a9;
+    border-radius: 50%;
+    margin: auto auto 30px;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 0 40px #00cfff33;
+    animation: glow 3s infinite alternate;
+}
+
+.core {
+    width: 42px;
+    height: 42px;
+    background: #42d9f5;
+    border-radius: 50%;
+    box-shadow: 0 0 30px #42d9f5;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 15px #00cfff33; }
+    to { box-shadow: 0 0 45px #00cfff77; }
+}
+
+.welcome h1 {
+    font-size: 30px;
+}
+
+.welcome h1 span {
+    color: #42d9f5;
+}
+
+.welcome p {
+    color: #8298b1;
+    margin-top: 12px;
+}
+
+/* MESSAGES */
+
+#messages {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message {
+    padding: 14px 18px;
+    border: 1px solid #20354e;
+    background: #101c2d;
+    border-radius: 12px;
+    max-width: 85%;
+    line-height: 1.9;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user {
+    align-self: flex-start;
+    background: #142a40;
+}
+
+.bot {
+    align-self: flex-end;
+}
+
+/* INPUT */
+
+.input-area {
+    width: calc(100% - 60px);
+    max-width: 850px;
+    margin: 15px auto;
+    background: #101a2a;
+    border: 1px solid #29425d;
+    border-radius: 14px;
+    padding: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 55px;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+}
+
+.controls button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#micBtn {
+    background: #1b3048;
+    color: white;
+}
+
+#sendBtn {
+    background: #42d9f5;
+    color: #07111d;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #536981;
+    font-size: 10px;
+    padding: 10px;
+}
+
+@media(max-width: 700px) {
+    .sidebar {
+        display: none;
+    }
+
+    .chat {
+        padding: 20px;
+    }
+
+    .welcome {
+        margin-top: 70px;
+    }
+
+    header {
+        padding: 0 20px;
+    }
+}
